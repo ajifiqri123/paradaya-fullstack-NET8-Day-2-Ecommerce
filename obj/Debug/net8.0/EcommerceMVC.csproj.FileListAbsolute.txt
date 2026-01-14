@@ -1,0 +1,109 @@
+D:\belajar-coding\paradaya\EcommerceMVC\bin\Debug\net8.0\EcommerceMVC.exe
+D:\belajar-coding\paradaya\EcommerceMVC\bin\Debug\net8.0\EcommerceMVC.dll
+D:\belajar-coding\paradaya\EcommerceMVC\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\belajar-coding\paradaya\EcommerceMVC\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\belajar-coding\paradaya\EcommerceMVC\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+D:\belajar-coding\paradaya\EcommerceMVC\bin\Debug\net8.0\appsettings.Development.json
+D:\belajar-coding\paradaya\EcommerceMVC\bin\Debug\net8.0\appsettings.json
+D:\belajar-coding\paradaya\EcommerceMVC\bin\Debug\net8.0\EcommerceMVC.staticwebassets.runtime.json
+D:\belajar-coding\paradaya\EcommerceMVC\bin\Debug\net8.0\EcommerceMVC.deps.json
+D:\belajar-coding\paradaya\EcommerceMVC\bin\Debug\net8.0\EcommerceMVC.runtimeconfig.json
+D:\belajar-coding\paradaya\EcommerceMVC\bin\Debug\net8.0\EcommerceMVC.pdb
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\EcommerceMVC.csproj.AssemblyReference.cache
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\EcommerceMVC.GeneratedMSBuildEditorConfig.editorconfig
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\EcommerceMVC.AssemblyInfoInputs.cache
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\EcommerceMVC.AssemblyInfo.cs
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\EcommerceMVC.csproj.CoreCompileInputs.cache
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\EcommerceMVC.MvcApplicationPartsAssemblyInfo.cache
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\EcommerceMVC.RazorAssemblyInfo.cache
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\EcommerceMVC.RazorAssemblyInfo.cs
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\staticwebassets.build.json
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\staticwebassets.development.json
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\staticwebassets\msbuild.EcommerceMVC.Microsoft.AspNetCore.StaticWebAssets.props
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\staticwebassets\msbuild.build.EcommerceMVC.props
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.EcommerceMVC.props
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.EcommerceMVC.props
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\staticwebassets.pack.json
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\scopedcss\bundle\EcommerceMVC.styles.css
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\scopedcss\projectbundle\EcommerceMVC.bundle.scp.css
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\Ecommerc.5D45C106.Up2Date
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\EcommerceMVC.dll
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\refint\EcommerceMVC.dll
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\EcommerceMVC.pdb
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\EcommerceMVC.genruntimeconfig.cache
+D:\belajar-coding\paradaya\EcommerceMVC\obj\Debug\net8.0\ref\EcommerceMVC.dll
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\bin\Debug\net8.0\appsettings.Development.json
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\bin\Debug\net8.0\appsettings.json
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\bin\Debug\net8.0\EcommerceMVC.staticwebassets.runtime.json
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\bin\Debug\net8.0\EcommerceMVC.exe
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\bin\Debug\net8.0\EcommerceMVC.deps.json
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\bin\Debug\net8.0\EcommerceMVC.runtimeconfig.json
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\bin\Debug\net8.0\EcommerceMVC.dll
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\bin\Debug\net8.0\EcommerceMVC.pdb
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\EcommerceMVC.csproj.AssemblyReference.cache
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\EcommerceMVC.GeneratedMSBuildEditorConfig.editorconfig
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\EcommerceMVC.AssemblyInfoInputs.cache
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\EcommerceMVC.AssemblyInfo.cs
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\EcommerceMVC.csproj.CoreCompileInputs.cache
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\EcommerceMVC.MvcApplicationPartsAssemblyInfo.cache
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\EcommerceMVC.RazorAssemblyInfo.cache
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\EcommerceMVC.RazorAssemblyInfo.cs
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\staticwebassets.build.json
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\staticwebassets.development.json
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\staticwebassets\msbuild.EcommerceMVC.Microsoft.AspNetCore.StaticWebAssets.props
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\staticwebassets\msbuild.build.EcommerceMVC.props
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.EcommerceMVC.props
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.EcommerceMVC.props
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\staticwebassets.pack.json
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\scopedcss\bundle\EcommerceMVC.styles.css
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\scopedcss\projectbundle\EcommerceMVC.bundle.scp.css
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\Ecommerc.5D45C106.Up2Date
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\EcommerceMVC.dll
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\refint\EcommerceMVC.dll
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\EcommerceMVC.pdb
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\EcommerceMVC.genruntimeconfig.cache
+D:\belajar-coding\paradaya\FullStack MVC NET\Fullstack NET 8 Day-2 Ecommerce\obj\Debug\net8.0\ref\EcommerceMVC.dll
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\bin\Debug\net8.0\appsettings.Development.json
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\bin\Debug\net8.0\appsettings.json
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\bin\Debug\net8.0\EcommerceMVC.staticwebassets.runtime.json
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\bin\Debug\net8.0\EcommerceMVC.staticwebassets.endpoints.json
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\bin\Debug\net8.0\EcommerceMVC.exe
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\bin\Debug\net8.0\EcommerceMVC.deps.json
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\bin\Debug\net8.0\EcommerceMVC.runtimeconfig.json
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\bin\Debug\net8.0\EcommerceMVC.dll
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\bin\Debug\net8.0\EcommerceMVC.pdb
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\EcommerceMVC.csproj.AssemblyReference.cache
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\EcommerceMVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\EcommerceMVC.AssemblyInfoInputs.cache
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\EcommerceMVC.AssemblyInfo.cs
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\EcommerceMVC.csproj.CoreCompileInputs.cache
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\EcommerceMVC.MvcApplicationPartsAssemblyInfo.cache
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\EcommerceMVC.RazorAssemblyInfo.cache
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\EcommerceMVC.RazorAssemblyInfo.cs
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\EcommerceMVC.sourcelink.json
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\scopedcss\bundle\EcommerceMVC.styles.css
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\scopedcss\projectbundle\EcommerceMVC.bundle.scp.css
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\staticwebassets.build.json
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\staticwebassets.development.json
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\swae.build.ex.cache
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\Ecommerc.5D45C106.Up2Date
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\EcommerceMVC.dll
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\refint\EcommerceMVC.dll
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\EcommerceMVC.pdb
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\EcommerceMVC.genruntimeconfig.cache
+C:\paradaya\e-commerce day 2\paradaya-fullstack-NET8-Day-2-Ecommerce\obj\Debug\net8.0\ref\EcommerceMVC.dll

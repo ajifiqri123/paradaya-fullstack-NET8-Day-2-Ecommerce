@@ -1,0 +1,51 @@
+@model EcommerceMVC.Models.Product
+
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<div class="container mt-5">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">@Model.Name</li>
+        </ol>
+    </nav>
+
+    <div class="row">
+        <!-- Product Image Section -->
+        <div class="col-md-6 mb-4">
+            <div class="card border-0 shadow-sm">
+                 <div class="bg-light d-flex align-items-center justify-content-center" style="height: 400px; width: 100%;">
+                     <span class="text-muted display-4">No Image</span>
+                 </div>
+            </div>
+        </div>
+
+        <!-- Product Details Section -->
+        <div class="col-md-6">
+            <h1 class="display-5 fw-bold">@Model.Name</h1>
+            <h2 class="text-primary mb-4">Rp @Model.Price.ToString("N0")</h2>
+            
+            <p class="lead">
+                @Model.Description
+            </p>
+
+            <hr class="my-4">
+
+            <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                <a asp-controller="Cart" asp-action="AddToCart" asp-route-productId="@Model.Id" class="btn btn-primary btn-lg px-4 me-md-2">Add to Cart</a>
+                <button class="btn btn-outline-secondary btn-lg px-4" type="button">Buy Now</button>
+            </div>
+            
+            <div class="mt-4">
+                <small class="text-muted">Category: Electronics (Example)</small><br>
+                <small class="text-muted">Product ID: @Model.Id</small>
+            </div>
+            
+            <div class="mt-5">
+                <a asp-action="Index" class="btn btn-link text-decoration-none">&larr; Back to Products</a>
+            </div>
+        </div>
+    </div>
+</div>
